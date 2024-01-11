@@ -1,4 +1,4 @@
-# $${\color{lightblue}Úvod}$$
+# <span style="color: lightblue;">Úvod</span>Úvod
 ## Definice UX/UI designu
 ## Důležitost UX/UI designu pro aplikace
 # Principy UX designu
