@@ -1,4 +1,3 @@
-# Principy návrhu UX-UI a jejich dopad na výkon aplikace
 ## Úvod
 - [Definice UX/UI designu]()
 - [Důležitost UX/UI designu pro aplikace]()
